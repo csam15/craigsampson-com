@@ -50,7 +50,7 @@ export default function Contact() {
             rel="noopener noreferrer"
             className="hover:text-macstudio-hover text-macstudio hover:underline"
           >
-            Macstudio
+            Mac Design Studio
           </a>
         </h2>
         <p>Remote</p>
