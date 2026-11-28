@@ -27,43 +27,11 @@ export default function NotFound() {
             Oops! The page you&apos;re looking for doesn&apos;t exist or has
             been moved.
           </p>
-          <p className="text-sm">
-            It might have been removed, had its name changed, or is temporarily
-            unavailable.
-          </p>
         </div>
 
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 items-center">
           <PrimaryButton link="/" label="Back to Home" />
-          <SecondaryButton link="/services" label="View Services" />
-        </div>
-
-        {/* Helpful Links */}
-        <div className="mt-8">
-          <p className="text-sm mb-3 font-semibold">Try these pages instead:</p>
-          <div className="flex flex-wrap gap-3 justify-center">
-            <Link
-              href="/about"
-              className="text-secondary hover:text-primary transition-colors"
-            >
-              About
-            </Link>
-            <span className="text-gray-400">•</span>
-            <Link
-              href="/services"
-              className="text-secondary hover:text-primary transition-colors"
-            >
-              Services
-            </Link>
-            <span className="text-gray-400">•</span>
-            <Link
-              href="/contact"
-              className="text-secondary hover:text-primary transition-colors"
-            >
-              Contact
-            </Link>
-          </div>
         </div>
       </div>
     </div>
